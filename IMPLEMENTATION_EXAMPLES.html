@@ -1,0 +1,306 @@
+<!-- PARALLAX WITH BACKGROUND IMAGES - IMPLEMENTATION EXAMPLES -->
+
+<!-- ============================================ -->
+<!-- EXAMPLE 1: Hero Section with Background -->
+<!-- ============================================ -->
+
+<section class="parallax-section">
+    <div class="parallax-bg primary-gradient" 
+         style="background-image: 
+                 linear-gradient(135deg, rgba(76, 100, 85, 0.5) 0%, rgba(76, 100, 85, 0.3) 100%),
+                 url('assets/images/hero/classroom-warm.jpg');
+                 background-size: cover;
+                 background-position: center;
+                 background-attachment: fixed;">
+    </div>
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content">
+        <h1>Where Every Child Feels at Home</h1>
+        <p>Professional childcare with warmth, safety, and educational excellence</p>
+        <a href="about.html" class="bg-white text-primary px-8 py-4 rounded-full font-label-md hover:scale-105 transition-all shadow-lg" style="display: inline-block;">
+            Learn More
+        </a>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EXAMPLE 2: Feature Cards with Images -->
+<!-- ============================================ -->
+
+<section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">Our Activities & Programs</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <!-- Card 1: Creative Arts -->
+            <div class="card group relative overflow-hidden cursor-pointer h-96">
+                <!-- Background Image -->
+                <div class="absolute inset-0 bg-cover bg-center transition-transform group-hover:scale-110 duration-500"
+                     style="background-image: url('assets/images/cards/painting-activity.jpg');"></div>
+                
+                <!-- Dark overlay for readability -->
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/70"></div>
+                
+                <!-- Content -->
+                <div class="relative z-10 flex flex-col justify-end h-full p-6 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Creative Arts</h3>
+                    <p class="text-sm opacity-90">Painting, crafts, and artistic expression daily</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Building & Construction -->
+            <div class="card group relative overflow-hidden cursor-pointer h-96">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform group-hover:scale-110 duration-500"
+                     style="background-image: url('assets/images/cards/block-building.jpg');"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/70"></div>
+                <div class="relative z-10 flex flex-col justify-end h-full p-6 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Building & Learning</h3>
+                    <p class="text-sm opacity-90">Blocks, construction, and problem-solving activities</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Outdoor Play -->
+            <div class="card group relative overflow-hidden cursor-pointer h-96">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform group-hover:scale-110 duration-500"
+                     style="background-image: url('assets/images/cards/outdoor-play.jpg');"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/70"></div>
+                <div class="relative z-10 flex flex-col justify-end h-full p-6 text-white">
+                    <h3 class="font-headline-md text-headline-md mb-2">Outdoor Fun</h3>
+                    <p class="text-sm opacity-90">Fresh air, playground activities, nature exploration</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EXAMPLE 3: CTA Section with Background -->
+<!-- ============================================ -->
+
+<section class="parallax-section">
+    <div class="parallax-bg secondary-gradient" 
+         style="background-image: 
+                 linear-gradient(135deg, rgba(131, 84, 24, 0.5) 0%, rgba(253, 189, 119, 0.3) 100%),
+                 url('assets/images/hero/outdoor-play.jpg');
+                 background-size: cover;
+                 background-position: center;
+                 background-attachment: fixed;">
+    </div>
+    <div class="parallax-overlay"></div>
+    <div class="parallax-content">
+        <h1>Ready to Schedule a Tour?</h1>
+        <p>Visit our facility and meet our caring team today</p>
+        <a class="inline-flex items-center gap-3 bg-white text-secondary px-10 py-5 rounded-full font-headline-md hover:scale-105 transition-all shadow-xl" href="https://wa.me/yournumber">
+            <span class="material-symbols-outlined">chat</span>
+            Message us on WhatsApp
+        </a>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EXAMPLE 4: Section with Background Pattern -->
+<!-- ============================================ -->
+
+<section class="px-margin-mobile md:px-margin-desktop py-20 relative overflow-hidden"
+         style="background-image: 
+                 linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                 url('assets/images/backgrounds/learning-space.jpg');
+                 background-size: cover;
+                 background-position: center;
+                 background-attachment: fixed;">
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Why Parents Love Us</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+            Warm, caring environment with professional excellence
+        </p>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div>
+                <div class="text-5xl mb-4">🏆</div>
+                <h3 class="font-headline-md text-on-surface mb-3">Licensed & Certified</h3>
+                <p class="text-on-surface-variant">All staff fully qualified and certified in childcare</p>
+            </div>
+            <div>
+                <div class="text-5xl mb-4">💚</div>
+                <h3 class="font-headline-md text-on-surface mb-3">Loving Care</h3>
+                <p class="text-on-surface-variant">Each child treated with warmth and individual attention</p>
+            </div>
+            <div>
+                <div class="text-5xl mb-4">🎓</div>
+                <h3 class="font-headline-md text-on-surface mb-3">Educational</h3>
+                <p class="text-on-surface-variant">Learning through play and hands-on activities</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- EXAMPLE 5: Team Section with Images -->
+<!-- ============================================ -->
+
+<section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+    <div class="max-w-6xl mx-auto">
+        <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">Meet Our Team</h2>
+        
+        <div class="grid md:grid-cols-4 gap-8">
+            <!-- Team Member 1 -->
+            <div class="text-center">
+                <div class="w-40 h-40 rounded-full mx-auto mb-6 overflow-hidden bg-primary-fixed">
+                    <img src="assets/images/team/sarah-director.jpg" 
+                         alt="Sarah Johnson - Director"
+                         class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Sarah Johnson</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Director & Founder</p>
+                <p class="text-on-surface-variant text-xs">115+ years in early childhood education</p>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="text-center">
+                <div class="w-40 h-40 rounded-full mx-auto mb-6 overflow-hidden bg-secondary-fixed">
+                    <img src="assets/images/team/emily-teacher.jpg" 
+                         alt="Emily Chen - Lead Teacher"
+                         class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Emily Chen</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Lead Infant Teacher</p>
+                <p class="text-on-surface-variant text-xs">Certified Montessori specialist</p>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="text-center">
+                <div class="w-40 h-40 rounded-full mx-auto mb-6 overflow-hidden bg-tertiary-fixed">
+                    <img src="assets/images/team/james-teacher.jpg" 
+                         alt="James Rodriguez - Activity Lead"
+                         class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">James Rodriguez</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Activity & Enrichment Lead</p>
+                <p class="text-on-surface-variant text-xs">Music and movement specialist</p>
+            </div>
+
+            <!-- Team Member 4 -->
+            <div class="text-center">
+                <div class="w-40 h-40 rounded-full mx-auto mb-6 overflow-hidden bg-primary-fixed">
+                    <img src="assets/images/team/lisa-care.jpg" 
+                         alt="Lisa Park - Care Assistant"
+                         class="w-full h-full object-cover">
+                </div>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Lisa Park</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Lead Care Assistant</p>
+                <p class="text-on-surface-variant text-xs">CPR/First Aid certified</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!-- CSS FOR IMAGE CARDS (Add to style.css) -->
+<!-- ============================================ -->
+
+<style>
+/* Image Card Styles */
+.card-with-image {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.3s ease;
+}
+
+.card-with-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, 
+                                rgba(0,0,0,0) 0%,
+                                rgba(0,0,0,0.3) 50%,
+                                rgba(0,0,0,0.7) 100%);
+    z-index: 1;
+    transition: all 0.3s ease;
+}
+
+.card-with-image:hover::before {
+    background: linear-gradient(to bottom, 
+                                rgba(0,0,0,0.1) 0%,
+                                rgba(0,0,0,0.4) 50%,
+                                rgba(0,0,0,0.8) 100%);
+}
+
+.card-with-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.card-image-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px;
+    color: white;
+}
+
+/* Responsive Images */
+.parallax-bg-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+    .parallax-bg-image {
+        background-attachment: scroll !important;
+    }
+}
+</style>
+
+<!-- ============================================ -->
+<!-- IMPLEMENTATION CHECKLIST -->
+<!-- ============================================ -->
+
+<!-- 
+✅ BEFORE USING:
+
+1. Download royalty-free images from:
+   - Unsplash.com
+   - Pexels.com
+   - Pixabay.com
+
+2. Save to folders:
+   assets/images/hero/classroom-warm.jpg
+   assets/images/cards/painting-activity.jpg
+   assets/images/cards/block-building.jpg
+   assets/images/cards/outdoor-play.jpg
+   assets/images/backgrounds/learning-space.jpg
+   assets/images/team/sarah-director.jpg
+   etc.
+
+3. Compress images using TinyPNG.com
+   Target: 100-300KB per image
+
+4. Test on mobile and desktop
+
+5. Ensure text is readable with overlay
+   (Add darker overlay if needed)
+
+✅ COLOR PALETTE TIPS:
+- Search for warm, natural lighting
+- Look for green/earth tones for primary
+- Brown/tan for secondary
+- Avoid neon, bright, or cold colors
+- Diversity: Show different ethnicities
+- Activity: Show learning/play in action
+
+✅ IMAGE SEARCH KEYWORDS:
+- "warm classroom children learning"
+- "toddlers playing outdoor natural"
+- "diverse children together happy"
+- "children hands creative activity"
+- "learning environment warm cozy"
+-->

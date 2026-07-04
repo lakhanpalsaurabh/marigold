@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | marigold Home Daycare · Waterloo Region</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff", "surface-container-highest": "#e4e2dd", "on-primary-fixed-variant": "#344c3e",
+                        "secondary-fixed-dim": "#faba75", "on-primary": "#ffffff", "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb781", "tertiary-fixed": "#ffdcc4", "inverse-primary": "#b2cdbb",
+                        "on-tertiary-fixed-variant": "#6f3800", "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdcbb", "primary-fixed": "#cee9d6", "surface-variant": "#e4e2dd",
+                        "on-secondary-fixed": "#2b1700", "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#673d00", "secondary-container": "#fdbd77",
+                        "on-secondary-container": "#784a0d", "background": "#fbf9f4", "surface-container-low": "#f5f3ee",
+                        "primary": "#4c6455", "inverse-surface": "#30312e", "on-background": "#1b1c19",
+                        "primary-fixed-dim": "#b2cdbb", "outline": "#727973", "on-primary-fixed": "#082014",
+                        "on-primary-container": "#273e31", "error-container": "#ffdad6", "on-tertiary-container": "#5b2d00",
+                        "on-error": "#ffffff", "surface-container-high": "#eae8e3", "tertiary-container": "#e68e45",
+                        "error": "#ba1a1a", "surface-dim": "#dbdad5", "primary-container": "#8fa998",
+                        "surface-container": "#f0eee9", "surface-bright": "#fbf9f4", "tertiary": "#924c00",
+                        "surface-tint": "#4c6455", "on-surface": "#1b1c19", "secondary": "#835418",
+                        "on-surface-variant": "#424844", "on-error-container": "#93000a", "surface": "#fbf9f4",
+                        "outline-variant": "#c2c8c2", "on-tertiary-fixed": "#2f1400"
+                    },
+                    "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    "spacing": { "unit": "8px", "margin-mobile": "16px", "gutter": "24px", "margin-desktop": "80px", "section-padding": "120px" },
+                    "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["30px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Navigation Header -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 py-3 rounded-full mt-4 mx-auto max-w-[95%] md:max-w-7xl bg-surface/80 backdrop-blur-md shadow-xl shadow-primary/5">
+    <a href="index.html" class="text-[20px] md:text-[28px] font-bold text-primary no-underline flex items-center gap-1.5">
+        <img src="assets/images/flower.png" alt="" class="h-7 md:h-9 w-auto">
+        marigold
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Home</a>
+        <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">About</a>
+        <a href="services.html" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-200">Services</a>
+        <a href="rates.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Rates</a>
+        <a href="faq.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">FAQ</a>
+    </nav>
+    <button class="md:hidden text-primary text-2xl" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+    <button data-contact-form-direct class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20 cursor-pointer">Get in touch</button>
+</header>
+
+<nav id="mobile-menu" class="hidden fixed top-20 left-0 right-0 bg-surface shadow-lg md:hidden z-40 rounded-b-3xl">
+    <div class="flex flex-col p-4 gap-1">
+        <a href="index.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Home</a>
+        <a href="about.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">About</a>
+        <a href="services.html" class="px-4 py-3 text-primary font-bold rounded-2xl">Services</a>
+        <a href="rates.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Rates</a>
+        <a href="faq.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">FAQ</a>
+        <div class="pt-2 pb-1 border-t border-surface-container mt-1">
+            <button data-contact-form-direct class="w-full bg-primary text-on-primary px-6 py-3 rounded-2xl font-label-md cursor-pointer text-center">
+                Get in touch
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-0">
+    <!-- Parallax Hero -->
+    <section class="parallax-section" style="min-height: 70vh;">
+        <div class="parallax-bg secondary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <div class="inline-flex items-center gap-2 bg-white/20 text-white text-sm font-semibold px-4 py-2 rounded-full border border-white/30 mb-6">
+                <span class="material-symbols-outlined text-[16px]">star</span>
+                Our Services
+            </div>
+            <h1>Care That Wraps Around<br>Your Family's Life</h1>
+            <p>From weekday infant care to weekend toddler programs, marigold offers flexible, licensed home daycare designed to fit real families' real schedules — in Waterloo Region.</p>
+        </div>
+    </section>
+
+    <!-- Age-Based Programs -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">Age-Based Programs</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Infant -->
+                <div class="card group hover:shadow-xl hover:scale-105 transition-all">
+                    <div class="w-16 h-16 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-[32px]">child_care</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Infant Program</h3>
+                    <p class="text-on-surface-variant mb-4 text-sm">Ages 0 – 18 months</p>
+                    <ul class="space-y-2 text-sm text-on-surface-variant">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Personalised care routines</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Sensory &amp; language development</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Tummy time &amp; motor milestones</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Safe sleep practices (Safe Sleep trained)</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Formula &amp; baby food accommodated</li>
+                    </ul>
+                </div>
+
+                <!-- Toddler -->
+                <div class="card group hover:shadow-xl hover:scale-105 transition-all">
+                    <div class="w-16 h-16 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-[32px]">toys</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Toddler Program</h3>
+                    <p class="text-on-surface-variant mb-4 text-sm">Ages 18 months – 3 years</p>
+                    <ul class="space-y-2 text-sm text-on-surface-variant">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Interactive play &amp; exploration</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Fine &amp; gross motor activities</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Language &amp; communication</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Social skill building in small groups</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Toilet learning support</li>
+                    </ul>
+                </div>
+
+                <!-- Preschool -->
+                <div class="card group hover:shadow-xl hover:scale-105 transition-all">
+                    <div class="w-16 h-16 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-[32px]">school</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Preschool Program</h3>
+                    <p class="text-on-surface-variant mb-4 text-sm">Ages 3 – 5 years</p>
+                    <ul class="space-y-2 text-sm text-on-surface-variant">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>School readiness preparation</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Early literacy &amp; numeracy</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>STEM exploration &amp; critical thinking</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Creative arts, music &amp; movement</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Emotional regulation coaching</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Stats Divider -->
+    <section class="parallax-section" style="min-height: 45vh;">
+        <div class="parallax-bg tertiary-gradient"></div>
+        <div class="parallax-overlay" style="background: rgba(0,0,0,0.3);"></div>
+        <div class="parallax-content">
+            <div class="flex flex-wrap justify-center gap-12 md:gap-20">
+                <div class="text-center">
+                    <p class="services-stat-num">7</p>
+                    <p class="text-white/80 text-sm font-semibold uppercase tracking-wider">Days a Week</p>
+                </div>
+                <div class="text-center">
+                    <p class="services-stat-num">6</p>
+                    <p class="text-white/80 text-sm font-semibold uppercase tracking-wider">Max Children</p>
+                </div>
+                <div class="text-center">
+                    <p class="services-stat-num">0–5</p>
+                    <p class="text-white/80 text-sm font-semibold uppercase tracking-wider">Ages Served</p>
+                </div>
+                <div class="text-center">
+                    <p class="services-stat-num">15+</p>
+                    <p class="text-white/80 text-sm font-semibold uppercase tracking-wider">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">Additional Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Weekend Care - Featured -->
+                <div class="card md:col-span-2 bg-secondary-fixed/40 border-2 border-secondary/20">
+                    <div class="flex flex-col md:flex-row md:items-center gap-6">
+                        <div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container flex-shrink-0">
+                            <span class="material-symbols-outlined text-[32px]">weekend</span>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <h3 class="font-headline-md text-headline-md text-on-surface">Weekend Care</h3>
+                                <span class="bg-secondary text-on-secondary text-xs font-bold px-3 py-1 rounded-full">Unique Offering</span>
+                            </div>
+                            <p class="text-on-surface-variant mb-3">
+                                marigold is open Saturday &amp; Sunday (8:00 AM – 5:00 PM), making us one of the only licensed home daycares in Waterloo Region to offer regulated weekend care. Perfect for families with non-traditional work schedules, healthcare workers, retail staff, and shift workers.
+                            </p>
+                            <p class="text-sm font-semibold text-secondary">$75/day · $140/full weekend · Monthly packages available</p>
+                        </div>
+                        <a href="rates.html" class="flex-shrink-0 bg-secondary text-on-secondary px-6 py-3 rounded-full font-label-md hover:scale-105 transition-transform text-center">See Weekend Rates →</a>
+                    </div>
+                </div>
+
+                <!-- Weekday Extended Hours -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-primary mb-4 block">access_time</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Weekday Care</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        Monday through Friday, 7:00 AM – 6:00 PM. Full-day and half-day options available for infants, toddlers, and preschoolers.
+                    </p>
+                    <a href="rates.html" class="text-primary font-bold text-sm hover:underline">See weekday rates →</a>
+                </div>
+
+                <!-- Parent Updates -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-secondary mb-4 block">photo_camera</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Daily Photos &amp; Updates</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        Real-time photos and milestone moments shared daily via WhatsApp. You'll feel close to your child's day even when you're at work.
+                    </p>
+                    <a href="#" class="text-secondary font-bold text-sm hover:underline">Learn more →</a>
+                </div>
+
+                <!-- Nutritional Programs -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-tertiary mb-4 block">restaurant</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Home-Cooked Meals</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        Nutritious, freshly prepared meals every day — breakfast, lunch, and afternoon snack. Nut-free kitchen. Allergy accommodations available. No pre-packaged food.
+                    </p>
+                    <a href="#" class="text-tertiary font-bold text-sm hover:underline">Learn more →</a>
+                </div>
+
+                <!-- Assessment -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-primary mb-4 block">assessment</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Development Check-Ins</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        Regular informal developmental check-ins shared with parents. We track milestones, celebrate growth, and communicate openly about your child's progress.
+                    </p>
+                    <a href="#" class="text-primary font-bold text-sm hover:underline">Learn more →</a>
+                </div>
+
+                <!-- Special Events -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-secondary mb-4 block">celebration</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Seasonal Activities &amp; Events</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        Seasonal crafts, sensory themes, cultural celebrations, and special activities throughout the year — making every week memorable.
+                    </p>
+                    <a href="#" class="text-secondary font-bold text-sm hover:underline">Learn more →</a>
+                </div>
+
+                <!-- Transition Support -->
+                <div class="card">
+                    <span class="material-symbols-outlined text-[32px] text-tertiary mb-4 block">psychology</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Settling-In Support</h3>
+                    <p class="text-on-surface-variant mb-4">
+                        We offer a gentle settling-in process for new children, helping them build comfort and trust with our caregiver and environment before their first full day.
+                    </p>
+                    <a href="#" class="text-tertiary font-bold text-sm hover:underline">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Philosophy -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">Our Approach</h2>
+            <div class="space-y-8">
+                <div class="flex gap-6 items-start">
+                    <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">lightbulb</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Play-Based Learning</h3>
+                        <p class="text-on-surface-variant">Children learn best through play. Our home environment is full of open-ended toys, creative materials, and natural objects that inspire curiosity and discovery — with zero screen time.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                    <div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">favorite</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Attachment-Based Care</h3>
+                        <p class="text-on-surface-variant">We believe secure attachment is the foundation of all learning. Our small group size and consistent caregiver model allow every child to form a trusting bond that supports their development.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                    <div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">nature</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Nature &amp; Outdoor Time</h3>
+                        <p class="text-on-surface-variant">Daily outdoor play in our fenced yard — rain or shine (within reason). Fresh air, gross motor movement, and connection with nature are built into every day at marigold.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="px-margin-mobile md:px-margin-desktop py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 -z-10 organic-wave"></div>
+        <div class="max-w-4xl mx-auto bg-primary text-on-primary rounded-[40px] md:rounded-[60px] p-10 md:p-20 text-center relative shadow-2xl shadow-primary/20">
+            <h2 class="font-headline-lg text-headline-lg mb-6">Ready to Learn More?</h2>
+            <p class="font-body-lg text-body-lg mb-10 opacity-90 max-w-xl mx-auto">
+                Book a personal tour and see our home in action. We welcome visits on weekdays and weekends.
+            </p>
+            <a href="#" data-contact-form-trigger class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-label-md text-sm font-bold hover:scale-105 active:scale-95 transition-all shadow-xl cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                Schedule a Tour
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<div style="background-color: #fbf9f4; margin-top: -2px;">
+<footer class="bg-secondary-container text-on-secondary-container font-body-md text-body-md rounded-t-[60px] md:rounded-t-[120px] w-full pt-24 pb-12 px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+    <div class="font-headline-lg text-headline-lg font-bold text-on-secondary-container mb-2">marigold</div>
+    <p class="text-on-secondary-container/60 text-sm mb-8">Licensed Home Daycare · Waterloo Region</p>
+    <div class="grid grid-cols-2 md:flex md:flex-row gap-6 md:gap-12 mb-12">
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Privacy Policy</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Terms of Service</a>
+        <a href="about.html" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">About Us</a>
+        <a href="#" data-contact-form-direct class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all cursor-pointer">Contact Us</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Parent Portal</a>
+    </div>
+    <div class="max-w-2xl text-on-secondary-container/60 mb-8 font-body-md">
+        © 2025 marigold Home Daycare. All rights reserved. Nurturing every child, every day.
+    </div>
+    <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+        </a>
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">thumb_up</span>
+        </a>
+    </div>
+</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

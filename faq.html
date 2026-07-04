@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | marigold Home Daycare · Waterloo Region</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff", "surface-container-highest": "#e4e2dd", "on-primary-fixed-variant": "#344c3e",
+                        "secondary-fixed-dim": "#faba75", "on-primary": "#ffffff", "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb781", "tertiary-fixed": "#ffdcc4", "inverse-primary": "#b2cdbb",
+                        "on-tertiary-fixed-variant": "#6f3800", "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdcbb", "primary-fixed": "#cee9d6", "surface-variant": "#e4e2dd",
+                        "on-secondary-fixed": "#2b1700", "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#673d00", "secondary-container": "#fdbd77",
+                        "on-secondary-container": "#784a0d", "background": "#fbf9f4", "surface-container-low": "#f5f3ee",
+                        "primary": "#4c6455", "inverse-surface": "#30312e", "on-background": "#1b1c19",
+                        "primary-fixed-dim": "#b2cdbb", "outline": "#727973", "on-primary-fixed": "#082014",
+                        "on-primary-container": "#273e31", "error-container": "#ffdad6", "on-tertiary-container": "#5b2d00",
+                        "on-error": "#ffffff", "surface-container-high": "#eae8e3", "tertiary-container": "#e68e45",
+                        "error": "#ba1a1a", "surface-dim": "#dbdad5", "primary-container": "#8fa998",
+                        "surface-container": "#f0eee9", "surface-bright": "#fbf9f4", "tertiary": "#924c00",
+                        "surface-tint": "#4c6455", "on-surface": "#1b1c19", "secondary": "#835418",
+                        "on-surface-variant": "#424844", "on-error-container": "#93000a", "surface": "#fbf9f4",
+                        "outline-variant": "#c2c8c2", "on-tertiary-fixed": "#2f1400"
+                    },
+                    "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    "spacing": { "unit": "8px", "margin-mobile": "16px", "gutter": "24px", "margin-desktop": "80px", "section-padding": "120px" },
+                    "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["30px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Navigation Header -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 py-3 rounded-full mt-4 mx-auto max-w-[95%] md:max-w-7xl bg-surface/80 backdrop-blur-md shadow-xl shadow-primary/5">
+    <a href="index.html" class="text-[20px] md:text-[28px] font-bold text-primary no-underline flex items-center gap-1.5">
+        <img src="assets/images/flower.png" alt="" class="h-7 md:h-9 w-auto">
+        marigold
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Home</a>
+        <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">About</a>
+        <a href="services.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Services</a>
+        <a href="rates.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Rates</a>
+        <a href="faq.html" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-200">FAQ</a>
+    </nav>
+    <button class="md:hidden text-primary text-2xl" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+    <button data-contact-form-direct class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20 cursor-pointer">Get in touch</button>
+</header>
+
+<nav id="mobile-menu" class="hidden fixed top-20 left-0 right-0 bg-surface shadow-lg md:hidden z-40 rounded-b-3xl">
+    <div class="flex flex-col p-4 gap-1">
+        <a href="index.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Home</a>
+        <a href="about.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">About</a>
+        <a href="services.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Services</a>
+        <a href="rates.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Rates</a>
+        <a href="faq.html" class="px-4 py-3 text-primary font-bold rounded-2xl">FAQ</a>
+        <div class="pt-2 pb-1 border-t border-surface-container mt-1">
+            <button data-contact-form-direct class="w-full bg-primary text-on-primary px-6 py-3 rounded-2xl font-label-md cursor-pointer text-center">
+                Get in touch
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-0">
+    <!-- Parallax Hero -->
+    <section class="parallax-section" style="min-height: 70vh;">
+        <div class="parallax-bg primary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <div class="inline-flex items-center gap-2 bg-white/20 text-white text-sm font-semibold px-4 py-2 rounded-full border border-white/30 mb-6">
+                <span class="material-symbols-outlined text-[16px]">help_center</span>
+                Common Questions
+            </div>
+            <h1>How Can We Help You?</h1>
+            <p>Everything you need to know about licensed home daycare at marigold — from daily schedules and weekend care to meals and registration.</p>
+        </div>
+    </section>
+
+    <!-- FAQ Filter + Accordion -->
+    <section class="px-margin-mobile md:px-margin-desktop pb-24">
+
+        <!-- Filter Pills -->
+        <div class="sticky top-20 z-30 py-4 mb-2" style="background: rgba(251,249,244,0.92); backdrop-filter: blur(12px);">
+            <div class="faq-pills-scroll max-w-3xl mx-auto flex gap-2 justify-center">
+                <button class="faq-filter-pill faq-pill-active" data-filter="all" onclick="filterFAQ('all')">
+                    <span class="material-symbols-outlined text-[14px]">apps</span> All Questions
+                </button>
+                <button class="faq-filter-pill" data-filter="costs" onclick="filterFAQ('costs')">
+                    <span class="material-symbols-outlined text-[14px]">payments</span> Costs &amp; Availability
+                </button>
+                <button class="faq-filter-pill" data-filter="health" onclick="filterFAQ('health')">
+                    <span class="material-symbols-outlined text-[14px]">health_and_safety</span> Health &amp; Safety
+                </button>
+                <button class="faq-filter-pill" data-filter="food" onclick="filterFAQ('food')">
+                    <span class="material-symbols-outlined text-[14px]">restaurant</span> Food &amp; Nutrition
+                </button>
+                <button class="faq-filter-pill" data-filter="learning" onclick="filterFAQ('learning')">
+                    <span class="material-symbols-outlined text-[14px]">psychology</span> Learning &amp; Play
+                </button>
+                <button class="faq-filter-pill" data-filter="caregivers" onclick="filterFAQ('caregivers')">
+                    <span class="material-symbols-outlined text-[14px]">badge</span> Caregivers
+                </button>
+            </div>
+        </div>
+
+        <div class="max-w-3xl mx-auto grid gap-4 mt-4">
+
+            <!-- ── COSTS & AVAILABILITY ── -->
+            <p class="faq-section-header" data-header-for="costs">Costs &amp; Availability</p>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">child_care</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Do you have space for my child? Is there a waitlist?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Our capacity is limited to a maximum of 6 children as required by our licence. Availability varies by age group and day type. We encourage families to reach out as early as possible — infant spots in particular fill quickly. If we're at capacity, we maintain a short waitlist and will contact you as soon as a spot opens. Weekend and weekday spots are tracked separately, so even if weekdays are full, weekends may have openings.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">weekend</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Do you really offer weekend care?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md mb-4">Yes! marigold is open Saturday and Sunday (8:00 AM – 5:00 PM), making us one of the only regulated home daycares in Waterloo Region to offer weekend care. We serve healthcare workers, retail staff, shift workers, and any family whose schedule doesn't fit Monday-to-Friday.</p>
+                    <p class="text-on-surface-variant font-body-md">Weekend care is available for all age groups (0–5 years) at $75/day or $140 for a full weekend. Monthly weekend packages are available for consistent coverage.</p>
+                    <div class="mt-4"><a href="rates.html" class="text-secondary font-bold text-sm hover:underline">View weekend rates →</a></div>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">how_to_reg</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How does enrollment work?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md mb-4">Enrollment starts with a free in-home tour — meet the caregiver, see the space, ask all your questions. If it's a good fit, we provide a registration package. A one-time $200 registration fee and a two-week deposit confirm your spot. Then we schedule a gentle settling-in week before your child's first full day.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full text-[12px] font-bold">Step 1: Tour</span>
+                        <span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full text-[12px] font-bold">Step 2: Registration</span>
+                        <span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full text-[12px] font-bold">Step 3: Settling-In</span>
+                        <span class="bg-secondary-container/20 text-on-secondary-container px-3 py-1 rounded-full text-[12px] font-bold">Step 4: First Day!</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How flexible are pickup and drop-off times?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Weekday hours are 7:00 AM – 6:00 PM (Monday–Friday) and weekend hours are 8:00 AM – 5:00 PM (Saturday–Sunday). Drop-off and pickup can happen anytime within those windows. We ask that families give us a heads-up if they expect to arrive significantly earlier or later than usual. A late pickup fee of $1/minute applies after a 10-minute grace period past closing time.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">beach_access</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What is your vacation and absence policy?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We offer two weeks of vacation credit per year at a 50% reduced rate to hold your child's spot while you travel. A minimum of 4 weeks' written notice is required. Standard monthly fees apply for regular sick days and absences — this guarantees your child's spot is always held. Holiday closures (statutory holidays) are shared in the annual calendar at the start of each year.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">sell</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Are there subsidized spots available?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">marigold is a private licensed home daycare. We do not directly administer government subsidies at this time. However, eligible families may be able to apply for Ontario's Canada-Wide Early Learning and Child Care (CWELCC) subsidy or Waterloo Region's child care subsidy program independently. We're happy to provide any documentation needed to support your subsidy application — just ask.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="costs">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">chat</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How do you communicate with parents? When can we visit?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We use WhatsApp for daily communication — photos, videos, milestone moments, and notes from the day are shared regularly. We respond to messages throughout the day (except during focused care time). Parents are welcome to visit anytime, especially during settling-in periods. We hold informal check-ins at pickup and are always available for a call when you need to talk.</p>
+                </div>
+            </div>
+
+            <!-- ── HEALTH & SAFETY ── -->
+            <p class="faq-section-header" data-header-for="health">Health &amp; Safety</p>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">verified</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Is marigold licensed?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Yes. marigold is a fully licensed home daycare operating under Ontario's Child Care and Early Years Act (CCEYA), 2014. We are licensed and regularly inspected by Waterloo Region Children's Services, meeting all provincial standards for health, safety, staff qualifications, and child-to-caregiver ratios. Copies of our licence and most recent inspection reports are available upon request.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">groups_2</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How many children do you care for at once?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">As a licensed home daycare, we care for a maximum of 6 children at one time across all age groups (0–5 years). This small group size is one of the most meaningful differences between marigold and a large centre — it means every child receives genuine individual attention, consistent care from the same caregiver, and a true home-like experience every single day.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">sick</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What happens when a child is sick?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We follow Waterloo Region's public health illness exclusion guidelines. If a child develops symptoms in our care (fever over 38°C, vomiting, diarrhea, or a rash), we contact parents immediately and ask for pickup within a reasonable time. Children must be symptom-free for 24 hours before returning. We do not administer medications except in documented medical cases (e.g., epinephrine auto-injectors) with written parental consent and a medical action plan.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">verified_user</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What safety measures are in place?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Our home is fully child-proofed with safety gates, outlet covers, locked medication and cleaning product storage, and a securely fenced outdoor play area. We have smoke and CO detectors, a fire extinguisher, and a fully stocked first aid kit. Our caregiver holds current Pediatric First Aid &amp; CPR certification and a clear police background check. All safety requirements set by Waterloo Region licensing are met and regularly reviewed.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">emergency</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What is your emergency evacuation plan?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We have a written emergency evacuation plan posted in the home, reviewed regularly and practised with all caregivers. In the event of a fire or emergency, all children are moved immediately to our designated meeting point. We maintain a go-bag with emergency contacts, health records for every child, and first aid supplies. Parents are contacted as soon as all children are safe. Our plan fully meets Waterloo Region licensing requirements.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="health">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">medical_services</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Do you have an anaphylaxis plan for severe allergies?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Yes. For any child with a documented severe allergy, we create an individual anaphylaxis action plan in collaboration with the family and their healthcare provider. Our home is fully nut-free by default. If a child carries an epinephrine auto-injector (EpiPen), we are trained in its use and keep it accessible at all times. All food ingredients are checked carefully and allergy information is shared clearly with every family in our care.</p>
+                </div>
+            </div>
+
+            <!-- ── FOOD & NUTRITION ── -->
+            <p class="faq-section-header" data-header-for="food">Food &amp; Nutrition</p>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="food">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+                            <span class="material-symbols-outlined">restaurant</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What meals and snacks do you provide?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We prepare fresh, home-cooked breakfast, lunch, and an afternoon snack every day. Our menus are designed to meet Canada's Food Guide recommendations and are adapted to the ages and developmental stages of the children in our care. No packaged food, no catering — everything is made from scratch in our kitchen with whole, fresh ingredients.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="food">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+                            <span class="material-symbols-outlined">no_meals</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What foods are not allowed? Can you accommodate our dietary needs?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Our kitchen is completely nut-free. We are experienced in accommodating common dietary requirements including vegetarian, vegan, halal, and culturally specific needs. Please share all dietary requirements during registration and we'll confirm how we can best accommodate your child. We take allergies and food preferences very seriously and communicate transparently if something cannot be safely offered.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="food">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+                            <span class="material-symbols-outlined">baby_changing_station</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Is a fridge available for breast milk? How is infant feeding handled?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Yes — we have a dedicated fridge for storing breast milk and formula. We follow each infant's individual feeding schedule as provided by parents, and track feeding times and quantities to share at pickup. Breast milk is stored in clearly labelled containers following safe handling protocols. Formula and baby food are fully accommodated and stored safely.</p>
+                </div>
+            </div>
+
+            <!-- ── LEARNING & PLAY ── -->
+            <p class="faq-section-header" data-header-for="learning">Learning &amp; Play</p>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">schedule</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What does a typical day look like?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We balance gentle structure with lots of free play. A typical day includes morning welcome and free play, breakfast, a focused activity (sensory play, art, reading, or outdoor time), mid-morning snack, structured learning or group play, home-cooked lunch, nap/quiet time, afternoon snack, outdoor play, and afternoon exploration until pickup. We follow each child's natural rhythms rather than a rigid schedule.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">toys</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How do play materials support learning and creativity?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We use open-ended, age-appropriate materials that encourage imagination, problem-solving, and creativity — including building blocks, sensory bins, art supplies, musical instruments, books, puzzles, and natural objects from the garden. There is zero screen time. Our environment is thoughtfully arranged to invite exploration, with materials rotated regularly to follow children's current interests and developmental stages.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">nature</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How much outdoor time do children get?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Daily outdoor play in our safely fenced backyard is a non-negotiable part of every day. Children typically spend 45–60 minutes outside, weather permitting. In winter, we dress appropriately for Canadian weather and go out unless conditions are extreme (below -15°C with windchill or active weather warnings). Outdoor time supports physical development, gross motor skills, sensory exploration, and a love of the natural world.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">diversity_3</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How are different cultural traditions integrated into the program?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We celebrate the diversity of our families. Seasonal themes include cultural and religious celebrations relevant to the children in our care — Diwali, Eid, Christmas, Lunar New Year, and more. Families are encouraged to share traditions, stories, foods, and music with us. Books and art materials reflecting diverse faces, families, and backgrounds are a natural part of our everyday environment.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">family_restroom</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How are families involved in the program?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Families are the most important people in a child's life, and we make sure you feel connected. We share daily updates via WhatsApp — photos, videos, and milestone moments — so you're never out of the loop. Parents are welcome to visit anytime. We hold informal check-ins at pickup and more structured conversations as needed. Your child's interests, routines, and home life directly shape how we plan our program.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="learning">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+                            <span class="material-symbols-outlined">mood_bad</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What happens if a child is angry or upset?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">We use a calm, attachment-based approach to support big emotions. We never use punitive discipline, isolation, or physical consequences. Instead, we co-regulate — sitting with the child, naming their feelings, and helping them work through the emotion safely. We use positive redirection, genuine empathy, and consistent boundaries. For children who need extra support, we work closely with families on strategies that carry through from home to daycare.</p>
+                </div>
+            </div>
+
+            <!-- ── CAREGIVERS ── -->
+            <p class="faq-section-header" data-header-for="caregivers">Caregivers &amp; About Us</p>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="caregivers">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">badge</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What qualifications does your caregiver have?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Our caregiver holds all certifications required under Ontario's CCEYA, including Pediatric First Aid &amp; CPR, Food Handler Certification, and Safe Sleep Training. We participate in ongoing professional development through Waterloo Region Children's Services and relevant early childhood training. Our home is regularly inspected, and we exceed the minimum requirements in all areas of licensing.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="caregivers">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">health_and_safety</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">Does someone on-site have CPR and First Aid certification?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">Yes. Our primary caregiver holds current Pediatric First Aid &amp; CPR certification, renewed on schedule as required by our licence. A fully stocked first aid kit is accessible throughout the home at all times. We are trained to respond to common emergencies including choking, allergic reactions, falls, and injuries — and we practise emergency procedures regularly.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="caregivers">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+                            <span class="material-symbols-outlined">person_off</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">What happens if the caregiver is sick or unavailable?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">The safety of the children always comes first. If our primary caregiver is ill or unavailable, we contact all families as early as possible — the evening before if we know in advance, or first thing in the morning for sudden illness. We maintain a network of approved backup support and will communicate the plan clearly. Fees are adjusted on a prorated basis for any unexpected closures on our end.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item group bg-surface-container-lowest rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-transparent hover:border-primary-container" data-category="caregivers">
+                <div class="flex justify-between items-center gap-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0">
+                            <span class="material-symbols-outlined">home</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface">How is a licensed home daycare different from a centre?</h3>
+                    </div>
+                    <span class="material-symbols-outlined icon-rotate transition-transform text-outline flex-shrink-0">expand_more</span>
+                </div>
+                <div class="accordion-content mt-4 border-t border-surface-container pt-6">
+                    <p class="text-on-surface-variant font-body-md">A licensed home daycare like marigold is regulated by the province — same as a centre — but operates in a real home with a maximum of 6 children. Your child gets genuine one-on-one attention, consistent care from the same person every day, home-cooked food, and the comfort of a familiar home environment. Research shows small-group home care is especially beneficial for infants and young toddlers who thrive on secure, consistent attachment.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Parallax Quote Divider -->
+    <section class="parallax-section" style="min-height: 45vh;">
+        <div class="parallax-bg primary-gradient"></div>
+        <div class="parallax-overlay" style="background: rgba(0,0,0,0.25);"></div>
+        <div class="parallax-content">
+            <span class="material-symbols-outlined text-white/50 mb-4 block" style="font-size: 48px; font-variation-settings: 'FILL' 1;">cottage</span>
+            <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 16px; letter-spacing: -0.01em;">A home your child will love coming to</h2>
+            <p style="color: rgba(255,255,255,0.8); max-width: 500px; margin: 0 auto;">Warm, regulated, and open every day of the week — marigold is where Waterloo Region families find true peace of mind.</p>
+        </div>
+    </section>
+
+    <!-- WhatsApp CTA -->
+    <section class="px-margin-mobile md:px-margin-desktop py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 -z-10 organic-wave"></div>
+        <div class="max-w-4xl mx-auto bg-primary text-on-primary rounded-[40px] md:rounded-[60px] p-10 md:p-20 text-center relative shadow-2xl shadow-primary/20">
+            <div class="absolute top-10 left-10 opacity-20 hidden md:block">
+                <span class="material-symbols-outlined text-[64px]">cottage</span>
+            </div>
+            <div class="absolute bottom-10 right-10 opacity-20 hidden md:block">
+                <span class="material-symbols-outlined text-[64px]">child_care</span>
+            </div>
+            <h2 class="font-headline-lg text-headline-lg mb-6">Still have questions?</h2>
+            <p class="font-body-lg text-body-lg mb-10 opacity-90 max-w-xl mx-auto">
+                We love to chat — reach out directly via WhatsApp for a warm, friendly response about marigold and your child's specific needs.
+            </p>
+            <a href="#" data-contact-form-trigger class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-label-md text-sm font-bold hover:scale-105 active:scale-95 transition-all shadow-xl cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                Schedule a Tour
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<div style="background-color: #fbf9f4; margin-top: -2px;">
+<footer class="bg-secondary-container text-on-secondary-container font-body-md text-body-md rounded-t-[60px] md:rounded-t-[120px] w-full pt-24 pb-12 px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+    <div class="font-headline-lg text-headline-lg font-bold text-on-secondary-container mb-2">marigold</div>
+    <p class="text-on-secondary-container/60 text-sm mb-8">Licensed Home Daycare · Waterloo Region</p>
+    <div class="grid grid-cols-2 md:flex md:flex-row gap-6 md:gap-12 mb-12">
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Privacy Policy</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Terms of Service</a>
+        <a href="about.html" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">About Us</a>
+        <a href="#" data-contact-form-direct class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all cursor-pointer">Contact Us</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Parent Portal</a>
+    </div>
+    <div class="max-w-2xl text-on-secondary-container/60 mb-8 font-body-md">
+        © 2025 marigold Home Daycare. All rights reserved. Nurturing every child, every day.
+    </div>
+    <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+        </a>
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">thumb_up</span>
+        </a>
+    </div>
+</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rates &amp; Enrollment | marigold Home Daycare · Waterloo Region</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-fixed-variant": "#344c3e",
+                        "secondary-fixed-dim": "#faba75",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "tertiary-fixed": "#ffdcc4",
+                        "inverse-primary": "#b2cdbb",
+                        "on-tertiary-fixed-variant": "#6f3800",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdcbb",
+                        "primary-fixed": "#cee9d6",
+                        "surface-variant": "#e4e2dd",
+                        "on-secondary-fixed": "#2b1700",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#673d00",
+                        "secondary-container": "#fdbd77",
+                        "on-secondary-container": "#784a0d",
+                        "background": "#fbf9f4",
+                        "surface-container-low": "#f5f3ee",
+                        "primary": "#4c6455",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c19",
+                        "primary-fixed-dim": "#b2cdbb",
+                        "outline": "#727973",
+                        "on-primary-fixed": "#082014",
+                        "on-primary-container": "#273e31",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#5b2d00",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#eae8e3",
+                        "tertiary-container": "#e68e45",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbdad5",
+                        "primary-container": "#8fa998",
+                        "surface-container": "#f0eee9",
+                        "surface-bright": "#fbf9f4",
+                        "tertiary": "#924c00",
+                        "surface-tint": "#4c6455",
+                        "on-surface": "#1b1c19",
+                        "secondary": "#835418",
+                        "on-surface-variant": "#424844",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f4",
+                        "outline-variant": "#c2c8c2",
+                        "on-tertiary-fixed": "#2f1400"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "margin-desktop": "80px",
+                        "section-padding": "120px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["30px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Navigation Header -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 py-3 rounded-full mt-4 mx-auto max-w-[95%] md:max-w-7xl bg-surface/80 backdrop-blur-md shadow-xl shadow-primary/5">
+    <a href="index.html" class="text-[20px] md:text-[28px] font-bold text-primary no-underline flex items-center gap-1.5">
+        <img src="assets/images/flower.png" alt="" class="h-7 md:h-9 w-auto">
+        marigold
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Home</a>
+        <a href="about.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">About</a>
+        <a href="services.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Services</a>
+        <a href="rates.html" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-200">Rates</a>
+        <a href="faq.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">FAQ</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-primary text-2xl" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+
+    <button data-contact-form-direct class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20 cursor-pointer">
+        Get in touch
+    </button>
+</header>
+
+<!-- Mobile Menu -->
+<nav id="mobile-menu" class="hidden fixed top-20 left-0 right-0 bg-surface shadow-lg md:hidden z-40 rounded-b-3xl">
+    <div class="flex flex-col p-4 gap-1">
+        <a href="index.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Home</a>
+        <a href="about.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">About</a>
+        <a href="services.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Services</a>
+        <a href="rates.html" class="px-4 py-3 text-primary font-bold rounded-2xl">Rates</a>
+        <a href="faq.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">FAQ</a>
+        <div class="pt-2 pb-1 border-t border-surface-container mt-1">
+            <button data-contact-form-direct class="w-full bg-primary text-on-primary px-6 py-3 rounded-2xl font-label-md cursor-pointer text-center">
+                Get in touch
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-0">
+    <!-- Parallax Hero -->
+    <section class="parallax-section" style="min-height: 85vh;">
+        <div class="parallax-bg tertiary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content" style="text-align: left; max-width: 1280px;">
+            <div class="flex flex-col md:flex-row items-center gap-12 w-full">
+                <div class="md:w-1/2">
+                    <div class="inline-flex items-center gap-2 bg-white/20 text-white text-sm font-semibold px-4 py-2 rounded-full border border-white/30 mb-6">
+                        Simple &amp; Transparent Pricing
+                    </div>
+                    <h1 style="text-align: left;">Rates for Every<br>Family's Schedule</h1>
+                    <p style="text-align: left; margin: 0 0 30px; max-width: 540px;">Whether you need care Monday through Friday or on weekends, marigold has flexible options. All rates include home-cooked meals, activities, and a nurturing home environment.</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#rates" class="bg-white text-tertiary font-label-md px-8 py-4 rounded-full hover:scale-105 transition-transform">View Rates</a>
+                        <a href="#included" class="border-2 border-white/60 text-white font-label-md px-8 py-4 rounded-full hover:bg-white/10 transition-colors">What's Included</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white/15 backdrop-blur rounded-[40px] p-8 md:p-10 border border-white/20">
+                        <h3 class="font-headline-md text-headline-md text-white mb-6">Why Our Rates?</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-white mt-1 flex-shrink-0">check_circle</span>
+                                <span class="text-white/90">Licensed by Waterloo Region — meeting all regulated care standards</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-white mt-1 flex-shrink-0">check_circle</span>
+                                <span class="text-white/90">Fresh, home-cooked meals &amp; snacks included every day</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-white mt-1 flex-shrink-0">check_circle</span>
+                                <span class="text-white/90">Small group setting — maximum 6 children, all ages</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-white mt-1 flex-shrink-0">check_circle</span>
+                                <span class="text-white/90">Weekend care available — rare in the Waterloo Region</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-white mt-1 flex-shrink-0">check_circle</span>
+                                <span class="text-white/90">CPR &amp; First Aid certified caregiver on-site at all times</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RATE TABS ===== -->
+    <section id="rates" class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-4">Our Rates</h2>
+            <p class="text-center text-on-surface-variant mb-10">All rates include meals, snacks, activities, and developmental care.</p>
+
+            <!-- Tab Switcher -->
+            <div class="flex justify-center mb-12">
+                <div class="rate-tabs-wrapper">
+                    <button id="tab-weekday" class="rate-tab rate-tab-active" onclick="switchRateTab('weekday')">
+                        <span class="material-symbols-outlined text-[18px]">work</span>
+                        Weekday Rates
+                        <span class="rate-tab-badge">Mon – Fri</span>
+                    </button>
+                    <button id="tab-weekend" class="rate-tab" onclick="switchRateTab('weekend')">
+                        <span class="material-symbols-outlined text-[18px]">weekend</span>
+                        Weekend Rates
+                        <span class="rate-tab-badge rate-tab-badge-accent">Sat – Sun</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Weekday Rates Panel -->
+            <div id="panel-weekday" class="rate-panel">
+                <div class="rate-panel-info">
+                    <span class="material-symbols-outlined text-primary">schedule</span>
+                    <span>Weekday hours: <strong>7:00 AM – 6:00 PM</strong>, Monday through Friday</span>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Infant -->
+                    <div class="rate-card group">
+                        <div class="rate-card-icon bg-primary-fixed text-primary">
+                            <span class="material-symbols-outlined text-[28px]">child_care</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-1">Infant Care</h3>
+                        <p class="text-on-surface-variant text-sm mb-6">Ages 0 – 18 months</p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Full Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 6:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$70<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$1,450/mo</p>
+                                </div>
+                            </div>
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Half Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 1:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$43<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$890/mo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2 text-sm text-on-surface-variant mb-8">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Personalized daily care routines</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Formula &amp; meals included</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Daily milestone updates</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Tummy time &amp; sensory play</li>
+                        </ul>
+                        <a href="#" data-contact-form-inquiry data-prefill-age="Infant (0 – 18 months)" class="block w-full text-center bg-primary text-on-primary py-3 rounded-full font-label-md hover:scale-105 transition-transform cursor-pointer">Inquire Now</a>
+                    </div>
+
+                    <!-- Toddler -->
+                    <div class="rate-card rate-card-featured group">
+                        <div class="rate-card-popular">Most Popular</div>
+                        <div class="rate-card-icon bg-tertiary-fixed text-tertiary">
+                            <span class="material-symbols-outlined text-[28px]">toys</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-1">Toddler Care</h3>
+                        <p class="text-on-surface-variant text-sm mb-6">Ages 18 months – 3 years</p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Full Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 6:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$58<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$1,200/mo</p>
+                                </div>
+                            </div>
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Half Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 1:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$36<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$745/mo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2 text-sm text-on-surface-variant mb-8">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Play-based learning activities</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Language development focus</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Nutritious meals &amp; snacks</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Outdoor exploration daily</li>
+                        </ul>
+                        <a href="#" data-contact-form-inquiry data-prefill-age="Toddler (18 months – 3 years)" class="block w-full text-center bg-primary text-on-primary py-3 rounded-full font-label-md hover:scale-105 transition-transform cursor-pointer">Inquire Now</a>
+                    </div>
+
+                    <!-- Preschool -->
+                    <div class="rate-card group">
+                        <div class="rate-card-icon bg-secondary-fixed text-secondary">
+                            <span class="material-symbols-outlined text-[28px]">school</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-1">Preschool Care</h3>
+                        <p class="text-on-surface-variant text-sm mb-6">Ages 3 – 5 years</p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Full Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 6:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$52<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$1,075/mo</p>
+                                </div>
+                            </div>
+                            <div class="rate-row">
+                                <div>
+                                    <p class="font-bold text-on-surface">Half Day</p>
+                                    <p class="text-xs text-on-surface-variant">7:00 AM – 1:00 PM</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-2xl font-bold text-primary">$32<span class="text-sm font-normal">/day</span></p>
+                                    <p class="text-xs text-on-surface-variant">~$665/mo</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2 text-sm text-on-surface-variant mb-8">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>School readiness prep</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Creative arts &amp; STEM play</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Social &amp; emotional skills</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[16px]">check</span>Reading &amp; early literacy</li>
+                        </ul>
+                        <a href="#" data-contact-form-inquiry data-prefill-age="Preschool (3 – 5 years)" class="block w-full text-center bg-primary text-on-primary py-3 rounded-full font-label-md hover:scale-105 transition-transform cursor-pointer">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Weekday footnote -->
+                <p class="text-center text-on-surface-variant text-sm mt-8">
+                    Monthly rates based on ~21 full days/month. Exact monthly tuition may vary. Drop-in daily rates available based on availability.
+                </p>
+            </div>
+
+            <!-- Weekend Rates Panel -->
+            <div id="panel-weekend" class="rate-panel hidden">
+                <div class="rate-panel-info rate-panel-info-accent">
+                    <span class="material-symbols-outlined text-secondary">weekend</span>
+                    <span>Weekend hours: <strong>8:00 AM – 5:00 PM</strong>, Saturday &amp; Sunday. One of Waterloo Region's only licensed weekend home daycares.</span>
+                </div>
+
+                <!-- Weekend All-Ages Card -->
+                <div class="max-w-3xl mx-auto">
+                    <div class="rate-card mb-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="rate-card-icon bg-secondary-fixed text-secondary">
+                                <span class="material-symbols-outlined text-[28px]">weekend</span>
+                            </div>
+                            <div>
+                                <h3 class="font-headline-md text-headline-md text-on-surface">Weekend Day Care</h3>
+                                <p class="text-on-surface-variant text-sm">All age groups · Saturday &amp; Sunday</p>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6 mb-8">
+                            <div class="bg-surface-container-low rounded-2xl p-6">
+                                <p class="font-bold text-on-surface mb-1">Single Weekend Day</p>
+                                <p class="text-xs text-on-surface-variant mb-3">Saturday or Sunday, 8:00 AM – 5:00 PM</p>
+                                <p class="text-3xl font-bold text-secondary">$75<span class="text-sm font-normal text-on-surface-variant">/day</span></p>
+                                <p class="text-xs text-on-surface-variant mt-1">All ages (0–5 years)</p>
+                            </div>
+                            <div class="bg-secondary-fixed/30 rounded-2xl p-6 border-2 border-secondary/20">
+                                <p class="font-bold text-on-surface mb-1">Full Weekend Package</p>
+                                <p class="text-xs text-on-surface-variant mb-3">Both Saturday &amp; Sunday</p>
+                                <p class="text-3xl font-bold text-secondary">$140<span class="text-sm font-normal text-on-surface-variant">/weekend</span></p>
+                                <p class="text-xs text-secondary mt-1 font-semibold">Save $10 vs. daily rate</p>
+                            </div>
+                        </div>
+
+                        <ul class="grid md:grid-cols-2 gap-3 text-sm text-on-surface-variant mb-8">
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>All age groups welcome (0–5 yrs)</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Home-cooked breakfast, lunch &amp; snack</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Full developmental activities</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Same cozy home environment</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Outdoor play &amp; exploration</li>
+                            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[16px]">check</span>Licensed, insured &amp; CPR-certified</li>
+                        </ul>
+
+                        <a href="#" data-contact-form-direct data-prefill-context="Weekend Inquiry" class="block w-full text-center bg-secondary text-on-secondary py-4 rounded-full font-label-md text-label-md hover:scale-105 transition-transform cursor-pointer text-base">
+                            Book Weekend Care
+                        </a>
+                    </div>
+
+                    <!-- Monthly Weekend add-on -->
+                    <div class="bg-primary text-on-primary rounded-[32px] p-8 text-center shadow-xl">
+                        <span class="material-symbols-outlined text-[36px] mb-4 block opacity-80">event_repeat</span>
+                        <h3 class="font-headline-md text-headline-md mb-3">Regular Weekend Enrollment</h3>
+                        <p class="opacity-90 mb-4 max-w-md mx-auto">
+                            Families who use weekend care consistently every week can lock in a <strong>monthly rate of $500/month</strong> for one weekend day per week (or <strong>$950/month</strong> for both days).
+                        </p>
+                    </div>
+                </div>
+
+                <p class="text-center text-on-surface-variant text-sm mt-8">
+                    Weekend spots are limited. We recommend booking at least 2 weeks in advance. Holiday weekend availability varies — please inquire.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- ===== END RATE TABS ===== -->
+
+    <!-- Parallax Value Divider -->
+    <section class="parallax-section" style="min-height: 45vh;">
+        <div class="parallax-bg secondary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <span class="material-symbols-outlined text-white/50 mb-4 block" style="font-size: 48px; font-variation-settings: 'FILL' 1;">format_quote</span>
+            <blockquote style="font-size: 26px; font-weight: 700; line-height: 1.4; max-width: 680px; margin: 0 auto 20px; letter-spacing: -0.01em;">"Transparent pricing, no hidden fees — and care that includes home-cooked meals, activities, and daily updates, always."</blockquote>
+            <p style="color: rgba(255,255,255,0.7); font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;">Meals · Activities · Daily Updates · All Included</p>
+        </div>
+    </section>
+
+    <!-- Fees & Policies -->
+    <section class="px-margin-mobile md:px-margin-desktop py-16">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-12">Fees &amp; Enrollment Policies</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-primary mb-3 block">assignment</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Registration Fee</h3>
+                    <p class="text-on-surface-variant text-sm">A one-time registration fee of <strong class="text-on-surface">$200</strong> is due upon enrollment confirmation. This covers your child's intake documentation and settling-in sessions.</p>
+                </div>
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-secondary mb-3 block">account_balance</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Deposit</h3>
+                    <p class="text-on-surface-variant text-sm">A <strong class="text-on-surface">two-week deposit</strong> is required to hold your child's spot. This is applied to your final two weeks of care at the end of enrollment.</p>
+                </div>
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-tertiary mb-3 block">family_restroom</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Sibling Discount</h3>
+                    <p class="text-on-surface-variant text-sm">Families enrolling two or more children receive a <strong class="text-on-surface">5% discount</strong> on the second child's fees. We love siblings and welcome the whole family!</p>
+                </div>
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-primary mb-3 block">beach_access</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Vacation Credit</h3>
+                    <p class="text-on-surface-variant text-sm">Two weeks of vacation credit per year at <strong class="text-on-surface">50% reduced rate</strong> to hold your spot while traveling. Requires 4 weeks' written notice.</p>
+                </div>
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-secondary mb-3 block">payments</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Payment Schedule</h3>
+                    <p class="text-on-surface-variant text-sm">Monthly fees are due on the <strong class="text-on-surface">1st of each month</strong>. We accept e-Transfer, cheque, or cash. A $25 late fee applies after the 5th of the month.</p>
+                </div>
+                <div class="card">
+                    <span class="material-symbols-outlined text-[28px] text-tertiary mb-3 block">sick</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Sick Day Policy</h3>
+                    <p class="text-on-surface-variant text-sm">We follow Waterloo Region's exclusion policy for illness. Monthly fees apply regardless of absence — spot-holding fees apply when a child is ill.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included Section -->
+    <section id="included" class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-headline-lg text-headline-lg text-center text-on-surface mb-16">What's Included in Every Day</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-primary text-[32px] flex-shrink-0">restaurant</span>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Home-Cooked Meals &amp; Snacks</h3>
+                        <p class="text-on-surface-variant">Fresh breakfast, lunch, and afternoon snack prepared in our home kitchen every day. Nut-free, allergy-aware, and child-friendly.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-secondary text-[32px] flex-shrink-0">psychology</span>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Developmental Activities</h3>
+                        <p class="text-on-surface-variant">Age-appropriate play, art, sensory exploration, stories, and outdoor time tailored to each child's stage of development.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-tertiary text-[32px] flex-shrink-0">photo_camera</span>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Daily Photos &amp; Updates</h3>
+                        <p class="text-on-surface-variant">We share daily highlights and milestone moments with parents through WhatsApp — you'll never miss a first smile or funny moment.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <span class="material-symbols-outlined text-primary text-[32px] flex-shrink-0">nature</span>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Outdoor Play Time</h3>
+                        <p class="text-on-surface-variant">Daily outdoor exploration in our safe, fenced yard. Fresh air, nature play, and physical activity are part of every day (weather permitting).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="px-margin-mobile md:px-margin-desktop py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-primary/5 -z-10 organic-wave"></div>
+        <div class="max-w-4xl mx-auto bg-primary text-on-primary rounded-[40px] md:rounded-[60px] p-10 md:p-20 text-center relative shadow-2xl shadow-primary/20">
+            <h2 class="font-headline-lg text-headline-lg mb-6">Ready to Book a Tour?</h2>
+            <p class="font-body-lg text-body-lg mb-10 opacity-90 max-w-xl mx-auto">
+                Come visit our cozy home and meet us in person. Tours available weekdays and weekends by appointment.
+            </p>
+            <a href="#" data-contact-form-trigger class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-label-md text-sm font-bold hover:scale-105 active:scale-95 transition-all shadow-xl cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                Schedule a Tour
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<div style="background-color: #fbf9f4; margin-top: -2px;">
+<footer class="bg-secondary-container text-on-secondary-container font-body-md text-body-md rounded-t-[60px] md:rounded-t-[120px] w-full pt-24 pb-12 px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+    <div class="font-headline-lg text-headline-lg font-bold text-on-secondary-container mb-2">marigold</div>
+    <p class="text-on-secondary-container/60 text-sm mb-8">Licensed Home Daycare · Waterloo Region</p>
+    <div class="grid grid-cols-2 md:flex md:flex-row gap-6 md:gap-12 mb-12">
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Privacy Policy</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Terms of Service</a>
+        <a href="about.html" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">About Us</a>
+        <a href="#" data-contact-form-direct class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all cursor-pointer">Contact Us</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Parent Portal</a>
+    </div>
+    <div class="max-w-2xl text-on-secondary-container/60 mb-8 font-body-md">
+        © 2025 marigold Home Daycare. All rights reserved. Nurturing every child, every day.
+    </div>
+    <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+        </a>
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">thumb_up</span>
+        </a>
+    </div>
+</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

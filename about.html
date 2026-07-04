@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | marigold Home Daycare · Waterloo Region</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e4e2dd",
+                        "on-primary-fixed-variant": "#344c3e",
+                        "secondary-fixed-dim": "#faba75",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb781",
+                        "tertiary-fixed": "#ffdcc4",
+                        "inverse-primary": "#b2cdbb",
+                        "on-tertiary-fixed-variant": "#6f3800",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#ffdcbb",
+                        "primary-fixed": "#cee9d6",
+                        "surface-variant": "#e4e2dd",
+                        "on-secondary-fixed": "#2b1700",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#673d00",
+                        "secondary-container": "#fdbd77",
+                        "on-secondary-container": "#784a0d",
+                        "background": "#fbf9f4",
+                        "surface-container-low": "#f5f3ee",
+                        "primary": "#4c6455",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c19",
+                        "primary-fixed-dim": "#b2cdbb",
+                        "outline": "#727973",
+                        "on-primary-fixed": "#082014",
+                        "on-primary-container": "#273e31",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#5b2d00",
+                        "on-error": "#ffffff",
+                        "surface-container-high": "#eae8e3",
+                        "tertiary-container": "#e68e45",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#dbdad5",
+                        "primary-container": "#8fa998",
+                        "surface-container": "#f0eee9",
+                        "surface-bright": "#fbf9f4",
+                        "tertiary": "#924c00",
+                        "surface-tint": "#4c6455",
+                        "on-surface": "#1b1c19",
+                        "secondary": "#835418",
+                        "on-surface-variant": "#424844",
+                        "on-error-container": "#93000a",
+                        "surface": "#fbf9f4",
+                        "outline-variant": "#c2c8c2",
+                        "on-tertiary-fixed": "#2f1400"
+                    },
+                    "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    "spacing": { "unit": "8px", "margin-mobile": "16px", "gutter": "24px", "margin-desktop": "80px", "section-padding": "120px" },
+                    "fontFamily": { "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["30px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+
+<!-- Navigation Header -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-6 py-3 rounded-full mt-4 mx-auto max-w-[95%] md:max-w-7xl bg-surface/80 backdrop-blur-md shadow-xl shadow-primary/5">
+    <a href="index.html" class="text-[20px] md:text-[28px] font-bold text-primary no-underline flex items-center gap-1.5">
+        <img src="assets/images/flower.png" alt="" class="h-7 md:h-9 w-auto">
+        marigold
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Home</a>
+        <a href="about.html" class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:scale-105 transition-transform duration-200">About</a>
+        <a href="services.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Services</a>
+        <a href="rates.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">Rates</a>
+        <a href="faq.html" class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-105 transition-transform duration-200">FAQ</a>
+    </nav>
+    <button class="md:hidden text-primary text-2xl" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined">menu</span>
+    </button>
+    <button data-contact-form-direct class="hidden md:inline-flex bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:scale-105 active:scale-95 transition-all shadow-lg shadow-primary/20 cursor-pointer">Get in touch</button>
+</header>
+
+<nav id="mobile-menu" class="hidden fixed top-20 left-0 right-0 bg-surface shadow-lg md:hidden z-40 rounded-b-3xl">
+    <div class="flex flex-col p-4 gap-1">
+        <a href="index.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Home</a>
+        <a href="about.html" class="px-4 py-3 text-primary font-bold rounded-2xl">About</a>
+        <a href="services.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Services</a>
+        <a href="rates.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">Rates</a>
+        <a href="faq.html" class="px-4 py-3 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-2xl">FAQ</a>
+        <div class="pt-2 pb-1 border-t border-surface-container mt-1">
+            <button data-contact-form-direct class="w-full bg-primary text-on-primary px-6 py-3 rounded-2xl font-label-md cursor-pointer text-center">
+                Get in touch
+            </button>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-0">
+    <!-- Parallax Hero -->
+    <section class="parallax-section" style="min-height: 80vh;">
+        <div class="parallax-bg primary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <div class="inline-flex items-center gap-2 bg-white/20 text-white text-sm font-semibold px-4 py-2 rounded-full border border-white/30 mb-6">
+                <span class="material-symbols-outlined text-[16px]">verified</span>
+                Licensed by Waterloo Region
+            </div>
+            <h1>A Nurturing Home<br>Away from Home</h1>
+            <p>At marigold, we believe the best early childhood care happens in a warm, loving home environment — where your child is truly known, not just supervised.</p>
+        </div>
+    </section>
+
+    <!-- License Banner -->
+    <section class="bg-primary-fixed px-margin-mobile md:px-margin-desktop py-8">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-primary text-[40px]">verified</span>
+                <div>
+                    <p class="font-bold text-on-surface text-lg">Licensed Home Daycare — Waterloo Region</p>
+                    <p class="text-on-surface-variant text-sm">Operating under Ontario's Child Care and Early Years Act (CCEYA), 2014. Regularly inspected by Waterloo Region Children's Services.</p>
+                </div>
+            </div>
+            <div class="flex gap-3 flex-wrap">
+                <span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1.5 rounded-full">CCEYA Compliant</span>
+                <span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1.5 rounded-full">First Aid Certified</span>
+                <span class="bg-primary/10 text-primary text-xs font-bold px-3 py-1.5 rounded-full">Fully Insured</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-12">
+            <div class="card text-center">
+                <span class="material-symbols-outlined text-[48px] text-primary mx-auto mb-6 block">favorite</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Our Mission</h3>
+                <p class="text-on-surface-variant">To give every child a warm, safe cocoon where they feel completely at home — nurturing the whole child through play, love, and discovery, every single day.</p>
+            </div>
+            <div class="card text-center">
+                <span class="material-symbols-outlined text-[48px] text-secondary mx-auto mb-6 block">cottage</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Our Home</h3>
+                <p class="text-on-surface-variant">marigold is a real home in the Waterloo Region — cozy, child-safe, and full of love. Kids thrive in small, familiar settings where they feel secure and known.</p>
+            </div>
+            <div class="card text-center">
+                <span class="material-symbols-outlined text-[48px] text-tertiary mx-auto mb-6 block">diversity_3</span>
+                <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Our Values</h3>
+                <p class="text-on-surface-variant">Safety, warmth, inclusion, curiosity, and compassion guide everything we do. Every child and family is welcomed exactly as they are.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story / About the Caregiver -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-16">
+            <div class="md:w-5/12">
+                <div class="relative">
+                    <div class="absolute -top-6 -left-6 w-32 h-32 bg-secondary-fixed rounded-full -z-10 blur-2xl opacity-50"></div>
+                    <div class="w-full aspect-square rounded-[40px] overflow-hidden shadow-2xl">
+                        <img src="assets/images/person.jpeg" alt="Caregiver" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="absolute -bottom-4 -right-4 bg-secondary-container rounded-2xl px-5 py-3 shadow-lg">
+                        <p class="font-bold text-on-secondary-container text-sm">15+ Years Experience</p>
+                        <p class="text-on-secondary-container/70 text-xs">Waterloo Region Licensed</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-7/12 space-y-6">
+                <span class="inline-block bg-primary/10 text-primary font-label-md text-sm px-4 py-1.5 rounded-full">About the Caregiver</span>
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">A Family That Cares Like Family</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                    marigold was founded with a simple belief: children flourish when they feel completely at home. As a licensed home daycare provider in Waterloo Region, we offer an intimate environment that no large centre can replicate.
+                </p>
+                <p class="font-body-md text-on-surface-variant">
+                    Our caregiver holds all required certifications under Ontario's CCEYA, including Pediatric First Aid &amp; CPR, and participates in ongoing professional development through Waterloo Region Children's Services. We maintain a strict child-to-caregiver ratio, keeping groups small so every child gets genuine one-on-one time.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <span class="bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold px-3 py-1.5 rounded-full">CCEYA Licensed</span>
+                    <span class="bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold px-3 py-1.5 rounded-full">Pediatric First Aid &amp; CPR</span>
+                    <span class="bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold px-3 py-1.5 rounded-full">Food Handling Certified</span>
+                    <span class="bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold px-3 py-1.5 rounded-full">Safe Sleep Trained</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Quote Divider -->
+    <section class="parallax-section" style="min-height: 50vh;">
+        <div class="parallax-bg secondary-gradient"></div>
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content">
+            <span class="material-symbols-outlined text-white/50 mb-4 block" style="font-size: 56px; font-variation-settings: 'FILL' 1;">format_quote</span>
+            <blockquote style="font-size: 28px; font-weight: 700; line-height: 1.4; max-width: 700px; margin: 0 auto 20px; letter-spacing: -0.01em;">"Every child deserves a place where they are known, loved, and celebrated — not just cared for."</blockquote>
+            <p style="color: rgba(255,255,255,0.7); font-size: 14px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;">marigold · Licensed Home Daycare · Waterloo Region</p>
+        </div>
+    </section>
+
+    <!-- Why Home-Based Section -->
+    <section class="px-margin-mobile md:px-margin-desktop py-20 bg-surface-container-low">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Why Home-Based Care?</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Research shows that small, home-based settings offer unique developmental advantages — especially for infants and toddlers.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">groups_2</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Small, Intimate Groups</h3>
+                        <p class="text-on-surface-variant">With a maximum of 6 children, your child is never lost in a crowd. Each child gets real individual attention, forming a genuine bond with their caregiver.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">schedule</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Flexible &amp; Consistent Routine</h3>
+                        <p class="text-on-surface-variant">We follow a warm, predictable daily rhythm that children find comforting — while remaining flexible enough to follow a child's natural energy and needs.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">home</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Real Home Environment</h3>
+                        <p class="text-on-surface-variant">Children learn life skills naturally in a home — setting the table, helping with simple tasks, playing in a real kitchen and living room. It mirrors family life.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">weekend</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Weekend Availability</h3>
+                        <p class="text-on-surface-variant">Unlike most daycare centres, marigold is open on Saturdays and Sundays — because we know working families don't always have a Monday-to-Friday schedule.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">verified</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Regulated &amp; Accountable</h3>
+                        <p class="text-on-surface-variant">Being licensed by Waterloo Region means we are held to provincial standards, undergo regular inspections, and operate transparently — giving you total peace of mind.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary flex-shrink-0 mt-1">
+                        <span class="material-symbols-outlined">restaurant</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Homemade Food, Always</h3>
+                        <p class="text-on-surface-variant">Every meal is prepared fresh in our kitchen — no institutional catering, no pre-packaged lunches. Wholesome, nut-free, and made with love every single day.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Parallax -->
+    <section class="parallax-section" style="min-height: 60vh;">
+        <div class="parallax-bg primary-gradient"></div>
+        <div class="parallax-overlay" style="background: rgba(0,0,0,0.35);"></div>
+        <div class="parallax-content">
+            <h2 style="font-size: 48px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 20px; font-family: 'Lora', Georgia, serif;">Come See Our Home</h2>
+            <p style="font-size: 18px; opacity: 0.9; margin-bottom: 40px; max-width: 560px; margin-left: auto; margin-right: auto;">We'd love to meet you and your little one. Schedule a personal tour — weekdays or weekends, whatever works for your family.</p>
+            <a href="#" data-contact-form-trigger class="inline-flex items-center gap-2 bg-white text-primary px-8 py-4 rounded-full font-label-md text-sm font-bold hover:scale-105 active:scale-95 transition-all shadow-xl cursor-pointer">
+                <span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                Schedule a Tour
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<div style="background-color: #2e3d33; margin-top: -2px;">
+<footer class="bg-secondary-container text-on-secondary-container font-body-md text-body-md rounded-t-[60px] md:rounded-t-[120px] w-full pt-24 pb-12 px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+    <div class="font-headline-lg text-headline-lg font-bold text-on-secondary-container mb-2">marigold</div>
+    <p class="text-on-secondary-container/60 text-sm mb-8">Licensed Home Daycare · Waterloo Region</p>
+    <div class="grid grid-cols-2 md:flex md:flex-row gap-6 md:gap-12 mb-12">
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Privacy Policy</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Terms of Service</a>
+        <a href="about.html" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">About Us</a>
+        <a href="#" data-contact-form-direct class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all cursor-pointer">Contact Us</a>
+        <a href="#" class="text-on-secondary-container/80 hover:text-on-secondary-container hover:underline underline-offset-4 transition-all">Parent Portal</a>
+    </div>
+    <div class="max-w-2xl text-on-secondary-container/60 mb-8 font-body-md">
+        © 2025 marigold Home Daycare. All rights reserved. Nurturing every child, every day.
+    </div>
+    <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+        </a>
+        <a href="#" class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center hover:bg-on-secondary-container/20 transition-all">
+            <span class="material-symbols-outlined text-[20px]">thumb_up</span>
+        </a>
+    </div>
+</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
